@@ -1,12 +1,12 @@
 {
-  "latestVersion": "2.2.0",
-  "date": "2026-11-24",
+  "latestVersion": "2.2.1",
+  "date": "2026-12-03",
   "size": "115.3",
-  "sha256": "D316715A699D55BDF3F6AD76C2037AC86A94B8CD3405731C7CD48AA1A3CD377A",
-  "downloadUrl": "https://github.com/jlKampos/OmniKar.App/releases/download/v2.2.0/com.companyname.OmniKar-Signed-2.2.0.apk",
+  "sha256": "4BCD82EDB847A13CE1D98C4E43B9AD7CF4A18DD59745C490EC7F9374185C197D",
+  "downloadUrl": "https://github.com/jlKampos/OmniKar.App/releases/download/v2.2.1/com.companyname.OmniKar-Signed-2.2.1.apk",
   "apkFiles": {
-    "latest": "com.companyname.OmniKar-Signed-2.2.0.apk",
-    "versioned": "com.companyname.OmniKar-Signed-2.2.0.apk"
+    "latest": "com.companyname.OmniKar-Signed-2.2.1.apk",
+    "versioned": "com.companyname.OmniKar-Signed-2.2.1.apk"
   },
   "androidRequirements": {
     "minSdk": 23,
@@ -14,6 +14,11 @@
     "minVersion": "Android 8.0 (API 23)"
   },
   "changelog": [
+    {
+      "version": "2.2.1",
+      "date": "2026-12-03",
+      "notes": "<ul><li><span class=\"ch-tag ch-tag-fix\">Correção</span>Combustíveis em Espanha: os preços voltaram a carregar. O serviço oficial espanhol mudou de endereço e a app passou a usar o novo.</li></ul>"
+    },
     {
       "version": "2.2.0",
       "date": "2026-11-24",
