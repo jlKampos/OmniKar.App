@@ -1,12 +1,12 @@
 {
-  "latestVersion": "2.2.1",
-  "date": "2026-12-03",
-  "size": "115.3",
-  "sha256": "4BCD82EDB847A13CE1D98C4E43B9AD7CF4A18DD59745C490EC7F9374185C197D",
-  "downloadUrl": "https://github.com/jlKampos/OmniKar.App/releases/download/v2.2.1/com.companyname.OmniKar-Signed-2.2.1.apk",
+  "latestVersion": "2.2.2",
+  "date": "2026-12-10",
+  "size": "114.91",
+  "sha256": "D005C405285502EF703FF28FF7B8A0F31B7E5B3DA57FE35067EE8C0BF75C6380",
+  "downloadUrl": "https://github.com/jlKampos/OmniKar.App/releases/download/v2.2.2/com.companyname.OmniKar-Signed-2.2.2.apk",
   "apkFiles": {
-    "latest": "com.companyname.OmniKar-Signed-2.2.1.apk",
-    "versioned": "com.companyname.OmniKar-Signed-2.2.1.apk"
+    "latest": "com.companyname.OmniKar-Signed-2.2.2.apk",
+    "versioned": "com.companyname.OmniKar-Signed-2.2.2.apk"
   },
   "androidRequirements": {
     "minSdk": 23,
@@ -14,6 +14,11 @@
     "minVersion": "Android 8.0 (API 23)"
   },
   "changelog": [
+    {
+      "version": "2.2.2",
+      "date": "2026-12-10",
+      "notes": "<ul><li><span class=\"ch-tag ch-tag-imp\">Melhoria</span>França — os preços carregam agora mais depressa (pedidos paginados) e o mapa vai-se preenchendo progressivamente enquanto carrega.</li><li><span class=\"ch-tag ch-tag-imp\">Melhoria</span>Espanha — nova fonte de preços com os dados oficiais do Ministério para a Transição Ecológica (via preciosgasolina.es): carregamento mais rápido do país inteiro, atualização dos preços 2 vezes por dia e preenchimento progressivo do mapa.</li><li><span class=\"ch-tag ch-tag-imp\">Melhoria</span>\"Mostrar todos os países\" — se um país estiver temporariamente indisponível, os restantes continuam a carregar normalmente, com um aviso discreto no mapa.</li><li><span class=\"ch-tag ch-tag-fix\">Correção</span>Espanha: postos com coordenadas trocadas na fonte (ex.: Pontevedra) continuam a ser colocados no sítio certo automaticamente.</li><li><span class=\"ch-tag ch-tag-fix\">Correção</span>Espanha: a indicação da fonte de preços no mapa deixou de bloquear os botões de tema e de GPS.</li></ul>"
+    },
     {
       "version": "2.2.1",
       "date": "2026-12-03",
