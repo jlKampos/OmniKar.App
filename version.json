@@ -1,12 +1,12 @@
 {
-  "latestVersion": "2.2.4",
-  "date": "2026-12-15",
-  "size": "115.34",
-  "sha256": "125DBAF632F23438FA5FC7952621401B608690F855453B3B2329392E06101B67",
-  "downloadUrl": "https://github.com/jlKampos/OmniKar.App/releases/download/v2.2.4/com.companyname.OmniKar-Signed-2.2.4.apk",
+  "latestVersion": "2.2.2",
+  "date": "2026-12-10",
+  "size": "114.91",
+  "sha256": "D005C405285502EF703FF28FF7B8A0F31B7E5B3DA57FE35067EE8C0BF75C6380",
+  "downloadUrl": "https://github.com/jlKampos/OmniKar.App/releases/download/v2.2.2/com.companyname.OmniKar-Signed-2.2.2.apk",
   "apkFiles": {
-    "latest": "com.companyname.OmniKar-Signed-2.2.4.apk",
-    "versioned": "com.companyname.OmniKar-Signed-2.2.4.apk"
+    "latest": "com.companyname.OmniKar-Signed-2.2.2.apk",
+    "versioned": "com.companyname.OmniKar-Signed-2.2.2.apk"
   },
   "androidRequirements": {
     "minSdk": 23,
@@ -14,11 +14,6 @@
     "minVersion": "Android 8.0 (API 23)"
   },
   "changelog": [
-      {
-      "version": "2.2.4",
-      "date": "2026-12-15",
-      "notes": "<ul><li><span class=\"ch-tag ch-tag-fix\">Corre\u00e7\u00e3o</span>Portugal: postos de marcas como a CEPSA e a PRIO deixavam de aparecer nos filtros de gas\u00f3leo e gasolina \u2014 a lista era cortada na primeira p\u00e1gina quando a fonte oficial inclu\u00eda postos sem coordenadas. Agora o carregamento faz todas as p\u00e1ginas e a lista de postos fica completa.</li></ul>"
-    },
     {
       "version": "2.2.2",
       "date": "2026-12-10",
@@ -296,4 +291,3 @@
     }
   ]
 }
-
